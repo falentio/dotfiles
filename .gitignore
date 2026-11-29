@@ -40,3 +40,6 @@ config/fish/tide-backup/
 
 # screenshot and run-log proof captured during a session, machine-local
 .audit/*
+
+# hallmark run state: the deal salt, screenshots and lint records of a build, machine-local
+.agents/skills/hallmark/.hallmark/
