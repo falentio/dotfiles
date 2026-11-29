@@ -81,22 +81,24 @@
       "updatedAt": "2026-09-08T03:13:33.834Z"
     },
     "animate": {
-      "source": "emilkowalski/skill",
+      "source": "emilkowalski/skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skill.git",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "skillPath": "skills/animate/SKILL.md",
-      "skillFolderHash": "a92e36f28d741aee4ff77d1a001300d7e86e07fe",
+      "skillFolderHash": "6a0393c04fe65ec31746b67956c5d7775a8b9dec",
       "installedAt": "2026-10-05T09:19:08.073Z",
-      "updatedAt": "2026-10-05T09:19:08.073Z"
+      "updatedAt": "2026-11-29T14:17:13.952Z"
     },
     "animation-vocabulary": {
-      "source": "emilkowalski/skill",
+      "source": "emilkowalski/skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skill.git",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "skillPath": "skills/animation-vocabulary/SKILL.md",
-      "skillFolderHash": "d49565744427887a1f719de1ceee04d941d4e681",
+      "skillFolderHash": "5b8f08921a61e64893d5d4572752b3362cb8a24d",
       "installedAt": "2026-10-05T09:19:08.077Z",
-      "updatedAt": "2026-10-05T09:19:08.077Z"
+      "updatedAt": "2026-11-29T14:17:13.964Z"
     },
     "apple-design": {
       "source": "emilkowalski/skill",
@@ -126,22 +128,24 @@
       "updatedAt": "2026-10-05T09:19:08.086Z"
     },
     "find-animation-opportunities": {
-      "source": "emilkowalski/skill",
+      "source": "emilkowalski/skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skill.git",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "skillPath": "skills/find-animation-opportunities/SKILL.md",
-      "skillFolderHash": "e6443880f38e33cf78e5d678471eed35e8566763",
+      "skillFolderHash": "4a44e78f996f1e1877ab6d2c82596c64c36e8bb9",
       "installedAt": "2026-10-05T09:19:08.088Z",
-      "updatedAt": "2026-10-05T09:19:08.088Z"
+      "updatedAt": "2026-11-29T14:17:13.968Z"
     },
     "improve-animations": {
-      "source": "emilkowalski/skill",
+      "source": "emilkowalski/skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skill.git",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "skillPath": "skills/improve-animations/SKILL.md",
-      "skillFolderHash": "cf1f7aabac34c08f2cf833f039fa99af2f415183",
+      "skillFolderHash": "f5891a5e4a2b535d59daf89f763abe7ed29135e5",
       "installedAt": "2026-10-05T09:19:08.091Z",
-      "updatedAt": "2026-10-05T09:19:08.091Z"
+      "updatedAt": "2026-11-29T14:17:13.966Z"
     },
     "prototype": {
       "source": "emilkowalski/skill",
@@ -255,11 +259,12 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github",
       "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.9.94",
       "skillPath": "skills/hyperframes/SKILL.md",
-      "skillFolderHash": "c69b4817a1fbedf43ce9cf5dddb146fa6e0b8fa3",
+      "skillFolderHash": "c8a4e37f734ed910d18bedd8881c14ced6f702d9",
       "pluginName": "core-skills",
       "installedAt": "2026-10-10T16:59:01.935Z",
-      "updatedAt": "2026-10-19T05:52:01.770Z"
+      "updatedAt": "2026-11-25T11:40:52.976Z"
     },
     "hallmark": {
       "source": "nutlope/hallmark",
@@ -270,6 +275,91 @@
       "pluginName": "hallmark",
       "installedAt": "2026-11-05T08:23:03.916Z",
       "updatedAt": "2026-11-05T08:23:03.916Z"
+    },
+    "design-taste-frontend": {
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
+      "pluginName": "taste-skill",
+      "installedAt": "2026-11-13T16:57:59.821Z",
+      "updatedAt": "2026-11-13T16:57:59.821Z"
+    },
+    "hyperframes-cli": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.9.94",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "skillFolderHash": "6100aad9f1fc9914e9a6099927b08a14ec32706b",
+      "pluginName": "core-skills",
+      "installedAt": "2026-11-25T11:40:53.035Z",
+      "updatedAt": "2026-11-25T11:40:53.035Z"
+    },
+    "hyperframes-registry": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.9.94",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "skillFolderHash": "36c5ff182a62d97203b7af84ace031a5b9ea02d6",
+      "pluginName": "core-skills",
+      "installedAt": "2026-11-25T11:40:53.053Z",
+      "updatedAt": "2026-11-25T11:40:53.053Z"
+    },
+    "media-use": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.9.94",
+      "skillPath": "skills/media-use/SKILL.md",
+      "skillFolderHash": "50d27e7f81a1b5c3c73e79d2cddc7cff188e2b65",
+      "pluginName": "core-skills",
+      "installedAt": "2026-11-25T11:40:53.055Z",
+      "updatedAt": "2026-11-25T11:40:53.055Z"
+    },
+    "reverse-any-video": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.9.94",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "skillFolderHash": "b422f0ff8cc86b5cc77e5aa86a885a84b65f1a36",
+      "pluginName": "core-skills",
+      "installedAt": "2026-11-25T11:40:53.057Z",
+      "updatedAt": "2026-11-25T11:40:53.057Z"
+    },
+    "style-sampling": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.9.94",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "skillFolderHash": "b39844c8bb0852558573c17a8cf4ccb368b62a20",
+      "pluginName": "core-skills",
+      "installedAt": "2026-11-25T11:40:53.060Z",
+      "updatedAt": "2026-11-25T11:40:53.060Z"
+    },
+    "animation-performance": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "skillPath": "skills/animation-performance/SKILL.md",
+      "skillFolderHash": "70a3674a7db0ef9a27fc5e4eb2f9afc70ad2f0d8",
+      "installedAt": "2026-11-29T14:17:13.954Z",
+      "updatedAt": "2026-11-29T14:17:13.954Z"
+    },
+    "review-animations": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "skillPath": "skills/review-animations/SKILL.md",
+      "skillFolderHash": "5b83aaadbcae77e09b07b5057c342b8074f7225b",
+      "installedAt": "2026-11-29T14:17:13.970Z",
+      "updatedAt": "2026-11-29T14:17:13.970Z"
     }
   },
   "dismissed": {
