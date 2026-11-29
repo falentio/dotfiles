@@ -3,9 +3,10 @@
 ## Chat convention
 
 - You can do html using t3 codes to show illustrations, chart, etc.
-- You can send mermaid code block and let t3 codes render(automatically) it if you need flow chart, etc.
+- You can send mermaid code block and let t3 codes render(automatically) it if you need flow chart, flow diagram, quartile diagram, etc.
 - Use /skill:text-tree-diagram for psudocode logic, especially before and after of your work
 - Leverage those 3 when do illustrations
+- Priority are html > mermaid > /skill:text-tree-diagram
 
 ## Tools run through codemode
 
