@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.1",
+  "lastChangelogVersion": "1.8.0",
   "defaultProvider": "9Router",
   "defaultModel": "deepseek",
   "defaultTools": [
